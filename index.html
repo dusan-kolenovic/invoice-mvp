@@ -68,7 +68,7 @@ a{color:var(--ctext)}
 <section class="band hero" aria-labelledby="t">
 <div class="wrap">
 <div>
-<p class="meta"><span class="ok">MVP statement agreed 15 Dec 2026</span><span class="sep" aria-hidden="true"></span><span>Draft v0.12</span></p>
+<p class="meta"><span class="ok">MVP statement agreed 15 Dec 2026</span><span class="sep" aria-hidden="true"></span><span>Draft v0.13</span></p>
 <h1 id="t">Invoice ingestion MVP</h1>
 <div class="leads">
 <p class="lead">The MVP replicates HighRadius’s most basic use case, a standard PO-based invoice upload, on one portal: Ariba.</p>
@@ -117,8 +117,8 @@ a{color:var(--ctext)}
 <h2 id="h-imp" data-r>From the whole initiative down to the MVP</h2>
 
 <div class="flow">
-<div class="fc" data-r style="--d:2"><span class="fl">Whole initiative</span><span class="fb"><span data-count="1100">~1,100</span> invoices a month</span><p>go to portal customers, and about 90% of them need a portal upload. Portal billing is about $102–108M a year, and $83.1M a year of it waits 17.5 days for manual upload.</p></div>
-<div class="fc open" data-r style="--d:3"><span class="fl">First portal: Ariba</span><span class="fb">Its share of invoices and dollars</span><span class="tc">To come: Open questions #15.2.a</span></div>
+<div class="fc" data-r style="--d:2"><span class="fl">Whole initiative</span><span class="fb"><span data-count="1100">~1,100</span> invoices a month</span><p>go to portal customers, and about 90% of them need a portal upload. Portal billing is about $102–108M a year, and $83.1M a year of it waits about 14 days on average for manual upload.</p></div>
+<div class="fc" data-r style="--d:3"><span class="fl">First portal: Ariba</span><span class="fb">About 385 invoices and $4.6M a month</span></div>
 <div class="fc open" data-r style="--d:4"><span class="fl">MVP customers</span><span class="fb">That portal’s customers with the simplest rules</span><p>Biggest volume first.</p><span class="tc">To come: Open questions #15.2.b</span></div>
 </div>
 <figure class="shot">
@@ -155,7 +155,7 @@ a{color:var(--ctext)}
 <li><span><b>Minimum scope, real value</b>The most basic HighRadius use case first, with nothing extra.</span></li>
 <li><span><b>Zero tech debt</b>One reusable spine. Each new customer is configuration (legal entity, invoice date rule, tax, line fill), not new code.</span></li>
 <li><span><b>Portal first</b>The portal with the simplest workflow and the highest volume. Then its customers, biggest volume first.</span></li>
-<li><span><b>Measure, then grow</b>The dashboard tracks the KPIs. More customers follow once the KPIs hold for 3 weeks in a row.</span></li>
+<li><span><b>Measure, then grow</b>The dashboard tracks the KPIs. More customers follow once the KPIs hold for 2 monthly billing runs in a row.</span></li>
 </ol></div>
 <div class="col d" data-r style="--d:3"><h3>Decisions made</h3>
 <ol>
@@ -290,7 +290,7 @@ button:focus-visible,.rail:focus-visible,a:focus-visible{outline:2px solid var(-
 <div data-r><h2 id="h-g">Post MVP</h2><p style="margin-top:14px">The MVP is also the baseline that speeds up everything after it. Its logic is built once, then configured.</p></div>
 <ul data-r style="--d:2">
 <li><b>One spine, configured</b>The MVP builds the core logic once: read, check, upload, confirm, report. After the MVP, each new customer needs only its configuration: legal entity, invoice date rule, tax and line fill. Each new portal needs only an adapter for its screens, on the same core.</li>
-<li><b>More customers, faster</b>New customers follow once the MVP’s KPIs hold for 3 weeks in a row. A new customer with similar rules needs only its configuration, not new code.</li>
+<li><b>More customers, faster</b>New customers follow once the MVP’s KPIs hold for 2 monthly billing runs in a row. A new customer with similar rules needs only its configuration, not new code.</li>
 <li><b>The next portals</b>Coupa and the others reuse the same core and the same dashboard. Each one needs only an adapter for its own screens.</li>
 </ul>
 </div>
