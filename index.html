@@ -68,7 +68,7 @@ a{color:var(--ctext)}
 <section class="band hero" aria-labelledby="t">
 <div class="wrap">
 <div>
-<p class="meta"><span class="ok">MVP statement agreed 15 Dec 2026</span><span class="sep" aria-hidden="true"></span><span>Draft v0.13</span></p>
+<p class="meta"><span class="ok">MVP hypothesis</span></p>
 <h1 id="t">Invoice ingestion MVP</h1>
 <div class="leads">
 <p class="lead">The MVP replicates HighRadius’s most basic use case, a standard PO-based invoice upload, on one portal: Ariba.</p>
@@ -117,14 +117,14 @@ a{color:var(--ctext)}
 <h2 id="h-imp" data-r>From the whole initiative down to the MVP</h2>
 
 <div class="flow">
-<div class="fc" data-r style="--d:2"><span class="fl">Whole initiative</span><span class="fb"><span data-count="1100">~1,100</span> invoices a month</span><p>go to portal customers, and about 90% of them need a portal upload. Portal billing is about $102–108M a year, and $83.1M a year of it waits 17.5 days for manual upload.</p></div>
+<div class="fc" data-r style="--d:2"><span class="fl">Whole initiative</span><span class="fb">About <span data-count="1140">1,140</span> invoices a month</span><p>go into customer portals. Portal billing is about $102–108M a year, and $83.1M a year of it waits 17.5 days for manual upload.</p></div>
 <div class="fc" data-r style="--d:3"><span class="fl">First portal: Ariba</span><span class="fb">About 385 invoices and $4.6M a month</span></div>
-<div class="fc" data-r style="--d:4"><span class="fl">MVP customers</span><span class="fb">20 Ariba customers, about 143 invoices a month</span><p>Biggest first.</p></div>
+<div class="fc" data-r style="--d:4"><span class="fl">MVP customers</span><span class="fb">20 Ariba customers, about 143 invoices a month</span></div>
 </div>
 <figure class="shot">
 <h3 data-r>How the new product dashboard shows it</h3>
 
-<div class="stage3d"><div class="frame" id="frame"><div class="chrome" aria-hidden="true"><i></i><i></i><i></i><span>Invoice ingestion dashboard · sample data</span></div><img src="dashboard2x.jpg" width="2464" height="953" alt="The dashboard’s Management view with sample data: automation rate for all portal customers and for MVP customers, invoices moved to same-day upload, and a monthly chart against the 30% HighRadius promise."></div></div>
+<div class="stage3d"><div class="frame" id="frame"><div class="chrome" aria-hidden="true"><i></i><i></i><i></i><span>Invoice ingestion dashboard · sample data</span></div><img src="dashboard2x.jpg" width="2464" height="953" alt="The dashboard’s Management view with sample data: automation rate for all portal customers and for MVP customers, invoices moved to same-day upload, and a monthly chart against the expected rate of 30%."></div></div>
 <figcaption class="cap"><span>Design with sample data. It counts every invoice that needs a portal upload, whichever bot moved it.</span><a class="cta" href="https://dusan-kolenovic.github.io/invoice/">Click to view the full dashboard<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></figcaption>
 </figure>
 
@@ -317,7 +317,7 @@ function countUp(el) {
   const to = +el.dataset.count, t0 = performance.now(), dur = 1000;
   const step = now => {
     const k = clamp((now - t0) / dur, 0, 1), e = 1 - (1 - k) ** 3;
-    el.textContent = '~' + Math.round(to * e).toLocaleString('en-US');
+    el.textContent = Math.round(to * e).toLocaleString('en-US');
     if (k < 1) requestAnimationFrame(step);
   };
   requestAnimationFrame(step);
